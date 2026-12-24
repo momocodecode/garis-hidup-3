@@ -1,0 +1,172 @@
+/* =========================================================
+   GARIS HIDUP — ALBUM KENANGAN DESIGN TOKENS
+   Palet ketat: Kertas #FAFBFF, Garis #C9DBF5, Tinta #1C2566,
+   Merah #E0343C, Stabilo #FFD43B, Hijau #17936B. Tanpa gradasi.
+   ========================================================= */
+
+:root,
+[data-theme="album-light"],
+[data-theme="notebook"] {
+  /* Palet Utama Album Kenangan */
+  --paper: #FAFBFF;
+  --paper-alt: #F2F5FC;
+  --paper-desk: #E6ECF8;
+  --rule: #C9DBF5;
+  --ink: #1C2566;
+  --ink-muted: #4A548A;
+  --ink-soft: #6C76A8;
+  --red: #E0343C;
+  --highlighter: #FFD43B;
+  --green: #17936B;
+  --polaroid-bg: #FFFFFF;
+  --polaroid-border: #D9E2F2;
+  --tape-bg: rgba(255, 212, 59, 0.42);
+  --tape-edge: rgba(28, 37, 102, 0.14);
+
+  /* Warna Sampul Default (berubah per jenjang hidup) */
+  --cover: #2B59C3;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #E8F0FE;
+
+  /* Pembatas Buku Warna-Warni (Datar, tanpa gradasi) */
+  --tab-jurnal: #2B59C3;
+  --tab-sekolah: #E0343C;
+  --tab-aset: #17936B;
+  --tab-relasi: #D94E8F;
+  --tab-aktivitas: #E58E26;
+
+  /* Skala Font KETAT — Hanya 4 Ukuran (mengikuti pengaturan Ukuran Teks) */
+  --text-scale: 1;
+  --fs-xl: calc(26px * var(--text-scale, 1));
+  --fs-lg: calc(20px * var(--text-scale, 1));
+  --fs-md: calc(17px * var(--text-scale, 1));
+  --fs-sm: calc(14px * var(--text-scale, 1));
+
+  /* Font Pasangan Resmi */
+  --font-hand: 'Patrick Hand', cursive, sans-serif;
+  --font-ui: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-pixel: 'Nunito', system-ui, sans-serif;
+  --font-mono: 'Nunito', system-ui, sans-serif;
+
+  /* Grid Spasi Kelipatan 8px & Tinggi Baris Kertas Jurnal */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 32px;
+  --line-step: 32px;
+  --paper-line-h: calc(30px * var(--text-scale, 1));
+
+  /* Kompatibilitas variabel lama untuk menu lain sebelum Tahap 3 */
+  --bg-body: var(--paper-desk);
+  --bg-shell: var(--paper);
+  --bg-card: var(--paper);
+  --bg-card-2: var(--paper-alt);
+  --bg-elevated: var(--paper-alt);
+  --border: var(--rule);
+  --border-strong: var(--ink);
+  --text-main: var(--ink);
+  --text-muted: var(--ink-muted);
+  --text-dim: var(--ink-soft);
+  --accent: var(--ink);
+  --accent-soft: #E8EEFA;
+  --mint: var(--green);
+  --mint-soft: #E4F5EE;
+  --pink: #D94E8F;
+  --amber: #C97A00;
+  --danger: var(--red);
+  --purple: #5A4A9C;
+  --ink-blue: var(--ink);
+  --stat-green: var(--green);
+  --stat-amber: #E0A800;
+  --stat-red: var(--red);
+  --shadow-pixel: 3px 3px 0 #1C2566;
+  --shadow-neon: 2px 3px 0 rgba(28, 37, 102, 0.14);
+}
+
+/* ===== MODE MALAM: BUKU TULIS GELAP BERGARIS (DATAR, TANPA GRADASI) ===== */
+[data-theme="album-night"],
+[data-theme="sepia-night"] {
+  --paper: #121833;
+  --paper-alt: #192145;
+  --paper-desk: #0C1024;
+  --rule: #2A3870;
+  --ink: #F2F5FF;
+  --ink-muted: #B6C3EE;
+  --ink-soft: #8A9AD1;
+  --red: #FF5B62;
+  --highlighter: #FFD43B;
+  --green: #2CC295;
+  --polaroid-bg: #1E2852;
+  --polaroid-border: #38498A;
+  --tape-bg: rgba(255, 212, 59, 0.28);
+  --tape-edge: rgba(242, 245, 255, 0.18);
+
+  --cover-ink: #FAFBFF;
+  --cover-tint: #1F2A56;
+
+  --bg-body: var(--paper-desk);
+  --bg-shell: var(--paper);
+  --bg-card: var(--paper);
+  --bg-card-2: var(--paper-alt);
+  --bg-elevated: #222C5A;
+  --border: var(--rule);
+  --border-strong: var(--ink);
+  --text-main: var(--ink);
+  --text-muted: var(--ink-muted);
+  --text-dim: var(--ink-soft);
+  --accent: #FFD43B;
+  --accent-soft: #25305E;
+  --mint: var(--green);
+  --mint-soft: #143734;
+  --pink: #F079B2;
+  --amber: #FFD43B;
+  --danger: var(--red);
+  --purple: #A79CE8;
+  --ink-blue: #9AB4FF;
+  --stat-green: var(--green);
+  --stat-amber: #FFD43B;
+  --stat-red: var(--red);
+  --shadow-pixel: 3px 3px 0 #070A18;
+  --shadow-neon: 2px 3px 0 rgba(7, 10, 24, 0.45);
+}
+
+/* ===== WARNA SAMPUL BERGANTI TIAP JENJANG HIDUP ===== */
+[data-life-stage="bayi"] {
+  --cover: #3B82C4;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #E8F3FC;
+}
+[data-life-stage="sd"] {
+  --cover: #E0343C;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #FCEAEA;
+}
+[data-life-stage="smp"] {
+  --cover: #1C2566;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #E8ECF8;
+}
+[data-life-stage="sma"] {
+  --cover: #4A5E82;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #EDF1F7;
+}
+[data-life-stage="kuliah"] {
+  --cover: #17936B;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #E4F5EE;
+}
+[data-life-stage="dewasa"] {
+  --cover: #8F4A2B;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #F7EEEA;
+}
+[data-life-stage="lansia"] {
+  --cover: #5B4380;
+  --cover-ink: #FAFBFF;
+  --cover-tint: #F1ECF8;
+}
+
+[data-theme="album-night"][data-life-stage] {
+  --cover-tint: #1E2852;
+}
